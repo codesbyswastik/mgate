@@ -1,0 +1,21 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "mgate",
+  "outputfilename": "mgate",
+  "frontend:dir": "frontend",
+  "frontend:install": "npm ci",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "http://localhost:5173",
+  "author": {
+    "name": "mgate",
+    "email": ""
+  },
+  "info": {
+    "companyName": "mgate",
+    "productName": "mgate",
+    "productVersion": "1.0.0",
+    "copyright": "Copyright 2026 mgate",
+    "comments": "Private LAN inventory and network health"
+  }
+}
